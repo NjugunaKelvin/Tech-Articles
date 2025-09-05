@@ -1,4 +1,4 @@
-
+@import "tailwindcss";
 .landing {
   background-color: rgb(42, 35, 35);
   padding: 20px;
