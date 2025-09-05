@@ -1,8 +1,9 @@
 @import "tailwindcss";
 .landing {
-  background-color: rgb(42, 35, 35);
+  background-color: rgb(32, 26, 26);
   padding: 20px;
   border-radius: 15px;
+  box-shadow: 1px 5px 10px 1px rgb(99, 36, 9);
 }
 .header {
   font-weight: bolder;
