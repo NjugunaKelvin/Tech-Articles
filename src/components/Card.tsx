@@ -1,7 +1,12 @@
 function Card () {
     return (
         <>
-        <h2>This is the Card</h2>
+        <div>
+            <img 
+                src="/1.jpg" 
+                alt="Blog Image" 
+            />
+        </div>
         </>
     )
 }

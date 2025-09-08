@@ -11,6 +11,7 @@ function App() {
       </p>
       <br />
       <hr />
+      <Card />
     </div>
 
     </>
